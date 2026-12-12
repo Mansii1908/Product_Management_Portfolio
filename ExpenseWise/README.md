@@ -4,7 +4,7 @@
 ExpenseWise is a CBDC-enabled corporate employee expense management platform built on Axis Bank's digital currency infrastructure. It helps organisations streamline employee expense management by automating reimbursements, enabling purpose-based digital payments, and providing better visibility and control over corporate spending. The platform simplifies expense processes for employees while helping finance teams manage budgets, track transactions, and ensure policy adherence.
 
 ## My Role
-Product Manager
+Product Manager:
 Worked across the end-to-end product development lifecycle, coordinating business, technology and banking stakeholders to drive product development and launch.
 
 ## Product Resources
